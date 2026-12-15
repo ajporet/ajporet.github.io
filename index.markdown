@@ -8,7 +8,7 @@ title: Home
 
 # About Me
 
-I am a fourth-year PhD student in Harvard’s Biophysics Graduate Program, working with <a href="https://www.desai-lab.com">Dr. Michael Desai</a> in the Departments of Organismic and Evolutionary Biology and Physics. My research focuses on understanding the dynamics of the adaptive immune system through quantitative and evolutionary approaches.
+I am a fifth-year PhD student in Harvard’s Biophysics Graduate Program, working with <a href="https://www.desai-lab.com">Dr. Michael Desai</a> in the Departments of Organismic and Evolutionary Biology and Physics. My research focuses on understanding the dynamics of the adaptive immune system through quantitative and evolutionary approaches.
 
 Previously, I worked with <a href="https://lieberman.science">Dr. Tami Lieberman</a> at the MIT Institute for Medical Engineering and Science (2019–2022), where I studied microbial evolution in cystic fibrosis infections and the skin microbiome. At MIT, I also received my undergraduate degree in Biological Engineering (Course 20), with a minor in Science, Technology, and Society studies, in 2022. After graduating, I briefly worked as a computational biology co-op at Day Zero Diagnostics (now part of bioMérieux), where I developed benchmarking approaches for a novel Oxford Nanopore–based sepsis diagnostic.
 
@@ -25,6 +25,15 @@ I am particularly interested in understanding epistatic constraints in antibody 
 ---
 
 # Publications and Patents
+
+**Alexandra J. Poret**\*, Joao A. Ascensao\*, Thomas Dupic, Alief Moulana, Jeffrey Chang, Tatiana Ruiz-Bedoya, Daniel P. Newton, Angela M. Phillips, and Michael M. Desai (2026).
+Contingency in the evolution of broadly neutralizing anti-influenza antibodies.
+*bioRxiv*. [DOI pending]
+
+
+Jaansi R. Patel, Won-Gyeom Yang, Jumanah Manzary... **Alexandra J. Poret**, Tatiana Ruiz-Bedoya, Michael M. Desai, Joao A. Ascensao (2026). 
+Epistasis generates antigen-specific tradeoffs and reshapes accessible maturation paths in HIV-1 bnAbs.
+*bioRxiv*. [10.64898/2026.12.09.772662](https://doi.org/10.64898/2026.12.09.772662)
 
 **Alexandra J. Poret**, Cristina Merakou, Georgia Lagoudas, Alyssa Haynes, Mathew Schaefers,
 Kathyrn Mansour, Ashley Cross, Johanna Goldberg, Paul Blainey, Tami D. Lieberman, Gregory Priebe (2025).
