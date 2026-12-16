@@ -28,7 +28,7 @@ I am particularly interested in understanding epistatic constraints in antibody 
 
 **Alexandra J. Poret**\*, Joao A. Ascensao\*, Thomas Dupic, Alief Moulana, Jeffrey Chang, Tatiana Ruiz-Bedoya, Daniel P. Newton, Angela M. Phillips, and Michael M. Desai (2026).
 Contingency in the evolution of broadly neutralizing anti-influenza antibodies.
-*bioRxiv*. [DOI pending]
+*in reveiw*. 
 
 
 Jaansi R. Patel, Won-Gyeom Yang, Jumanah Manzary... **Alexandra J. Poret**, Tatiana Ruiz-Bedoya, Michael M. Desai, Joao A. Ascensao (2026). 
